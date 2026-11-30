@@ -1,0 +1,34 @@
+SOHBET - KURULUM
+
+1) https://nodejs.org adresinden Node.js (LTS) kurun.
+2) Bu klasörü zip'ten çıkarın.
+3) Windows: baslat.bat dosyasına çift tıklayın.
+   Mac/Linux: Terminal'de bu klasörde  node server.js  yazın.
+4) Chrome veya Edge'de http://localhost:3000 adresini açın, kayıt olun.
+5) Uygulama gibi kurmak için adres çubuğunun sağındaki "Yükle" simgesine
+   tıklayın (ya da menü > Uygulamayı yükle / Sohbet'i yükle).
+
+ARKADAŞLARLA KULLANMAK
+- Aynı Wi-Fi'da: sunucu açılırken yazılan "Aynı Wi-Fi'daki arkadaşlar"
+  adresini onlara verin. Windows güvenlik duvarı sorarsa izin verin.
+  (Bu adres https olmadığı için arkadaşlarınız tarayıcıdan kullanır,
+  uygulama olarak kuramaz.)
+- Farklı yerlerden (bu sürüm ücretsiz tünellerle de çalışır): sunucunun internette çalışması gerekir (bir barındırma
+  servisine yüklemek ya da bir tünel aracı kullanmak). Bu dosyalarda bu adım
+  hazır değildir.
+
+NOTLAR
+- Kullanıcılar ve mesajlar data.json dosyasında tutulur. Silerseniz her şey sıfırlanır.
+- Sunucu penceresi kapalıyken sohbet çalışmaz.
+
+YENİLİKLER: fotoğraf ve sesli mesaj, grup sohbeti, sohbeti kapatma (✕), hesap silme.
+Yüklenen fotoğraf ve sesler "uploads" klasöründe tutulur. Sesli mesaj için https adresi
+(tünel adresi) ya da localhost gerekir; http://192.168... adresinde mikrofon çalışmaz.
+Profil (fotoğraf + isim), Ayarlar (tema ve baloncuk rengi), grup detayları ve emoji paneli eklendi.
+
+YENİ (v2): sesli/görüntülü arama (sohbet başlığındaki telefon/kamera simgeleri), konuşan kişinin etrafında
+yeşil halka, mikrofon ve kamera aç/kapat, aramaya kişi ekleme, biyografi (Profil'den), engelleme
+(profilde isminin yanındaki ⋮), "Görüldü", okunmamış mesaj göstergesi (mavi nokta), grupta sadece yönetici
+kişi çıkarabilir, hızlı emoji paneli.
+ARAMA NOTU: Arama için mikrofon/kamera gerekir -> https tünel adresi ya da localhost kullanın.
+Farklı internetlerdeki iki kişi bazen (katı NAT) bağlanamayabilir; bunun için TURN sunucusu gerekir.
